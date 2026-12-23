@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DroidSky</string>
+    <string name="accessibility_service_label">DroidSky 语音控屏服务</string>
+    <string name="accessibility_service_description">用于读取当前屏幕控件并按你的语音指令自动执行点击、滑动、输入与打开应用。</string>
+</resources>

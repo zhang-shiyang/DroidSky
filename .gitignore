@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+*.keystore
+*.jks
+*.apk
+
+# Large prebuilt native AAR and ONNX speech models (fetched via scripts/setup-models.*)
+app/libs/*.aar
+app/src/main/assets/*.onnx
+app/src/main/assets/sherpa-sensevoice/
+app/src/main/assets/sherpa-zh/
